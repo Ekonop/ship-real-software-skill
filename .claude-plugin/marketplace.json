@@ -1,0 +1,17 @@
+{
+  "name": "ship-real-software-skill",
+  "owner": {
+    "name": "Vansh Pratap Singh"
+  },
+  "plugins": [
+    {
+      "name": "ship-real-software",
+      "description": "Build software as a real, polished, usable product instead of a stub or demo: definition of done, wired settings, onboarding, honest verification, and approval gates.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ship-real-software"
+      ]
+    }
+  ]
+}
