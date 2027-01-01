@@ -2,6 +2,17 @@
 
 ![Type](https://img.shields.io/badge/type-Agent%20Skill-0284c7?style=flat-square) ![Compatible](https://img.shields.io/badge/works%20with-Claude%20%7C%20Cursor%20%7C%20Gemini-1f2937?style=flat-square) ![Focus](https://img.shields.io/badge/focus-Production%20Quality-0f766e?style=flat-square)
 
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/architecture-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/architecture-light.svg" />
+    <img src="docs/assets/architecture-dark.svg" width="900" alt="Agent skill enforcing real, polished, usable software delivery through definition of done, wired settings, onboarding, and honest verification." />
+  </picture>
+  <br />
+  <sub>Generated from <a href="diagrams/architecture.motion"><code>diagrams/architecture.motion</code></a> using <a href="https://github.com/Ekonop/readme-motion">readme-motion</a>.</sub>
+</p>
+
 An agent skill for building software as a real, polished, usable product —
 not a stub, demo, or screenshot-good first pass.
 

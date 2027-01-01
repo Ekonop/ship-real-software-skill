@@ -1,0 +1,22 @@
+diagram flow
+name architecture
+title ship-real-software Workflow
+desc Agent skill enforcing real, polished, usable software delivery through definition of done, wired settings, onboarding, and honest verification.
+band Agent skill · zero stubs · real verification
+accent #0f766e
+speed 1.0
+
+node scope "Define Done" col=0 icon=terminal tag="requirements"
+  item "Real user flows first"
+  item "Approval gates"
+
+node build "Build Real Product" col=1 icon=bolt tag="no stubs or mocks"
+  item "Wired settings & state"
+  item "Onboarding & error UX"
+
+node verify "Verify Honestly" col=2 icon=shield tag="ship gate"
+  item "End-to-end tests"
+  item "Evidence before claiming"
+
+link scope build "plan → implement" sub="complete features" style=fwd tone=signal
+link build verify "test → audit" sub="production ready" style=fwd tone=media
