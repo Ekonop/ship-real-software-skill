@@ -1,5 +1,7 @@
 # ship-real-software-skill
 
+![Type](https://img.shields.io/badge/type-Agent%20Skill-0284c7?style=flat-square) ![Compatible](https://img.shields.io/badge/works%20with-Claude%20%7C%20Cursor%20%7C%20Gemini-1f2937?style=flat-square) ![Focus](https://img.shields.io/badge/focus-Production%20Quality-0f766e?style=flat-square)
+
 An agent skill for building software as a real, polished, usable product —
 not a stub, demo, or screenshot-good first pass.
 
